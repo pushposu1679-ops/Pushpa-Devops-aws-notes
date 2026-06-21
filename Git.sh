@@ -14,3 +14,5 @@ ls : list the files and folders
 cd : current directory
 vi : to create file
 vim : it will create and open file
+rm : to delete the files
+
